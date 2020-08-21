@@ -28,6 +28,6 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
 
 This moved to version 1.02 after some fixes and added a bank of 4 switches which allows the selection of CPU speed and the video output standard (RGB, VGA).
 
-https://stardot.org.uk/forums/download/file.php?id=57491&mode=view
+![](https://stardot.org.uk/forums/download/file.php?id=57491&mode=view)
 
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
