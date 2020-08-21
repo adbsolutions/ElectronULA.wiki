@@ -12,7 +12,7 @@ This is a picture of rev 1.0 of the board
 
 The Eepizza board plugs into the above board as per the picture below
 
-https://stardot.org.uk/forums/download/file.php?id=60241&mode=view
+![](https://stardot.org.uk/forums/download/file.php?id=60241&mode=view)
 
 More info here
 
