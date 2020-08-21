@@ -37,12 +37,17 @@ Switch Off = 1, On = 0 as per physical switch legend
 Switch default 1=off, 2=off, 3=on, 4=off
 
 Switch 1 - On None Interlaced, Off Interlaced
+
 Switch 2 - CPU Speed
+
 Switch 3 - CPU Speed
 
   00 - 1Mhz No Memory Contention
+
   01 - 1Mhz/2Mhz Memory Contention in modes 0-3 (Real Electron)
+
   10 - 2Mhz No Memory Contention
+
   11 - 4Mhz No Memory Contention
 
 
