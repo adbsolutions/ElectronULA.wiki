@@ -32,7 +32,7 @@ See here
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
 
-This moved to version 1.02 after some fixes and added a bank of 4 switches which allows the selection of CPU speed and the video output standard (RGB, VGA).
+This moved to version 1.02 after some fixes and added a bank of 4 switches which allows the selection of CPU speed and the video interlacing.
 
 ![](https://stardot.org.uk/forums/download/file.php?id=57491&mode=view)
 
