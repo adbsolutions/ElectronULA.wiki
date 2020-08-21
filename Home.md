@@ -30,4 +30,17 @@ This moved to version 1.02 after some fixes and added a bank of 4 switches which
 
 ![](https://stardot.org.uk/forums/download/file.php?id=57491&mode=view)
 
+The switches work as follows
+
+-- Switch Off = 1, On = 0 as per physical switch legend
+-- Switch default 1=off, 2=off, 3=on, 4=off
+-- Switch 1 - On None Interlaced, Off Interlaced
+-- Switch 2 - CPU Speed
+-- Switch 3 - CPU Speed
+--
+-- 			  00 - 1Mhz No Memory Contention
+-- 			  01 - 1Mhz/2Mhz Memory Contention in modes 0-3 (Real Electron)
+-- 			  10 - 2Mhz No Memory Contention
+-- 			  11 - 4Mhz No Memory Contention
+
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
