@@ -8,7 +8,7 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 This is a picture of rev 1.0 of the board
 
-ULA Socket
+ULA Socket on the Electron circuit board
 
 ![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
 
