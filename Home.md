@@ -43,4 +43,5 @@ Switch 3 - CPU Speed
   10 - 2Mhz No Memory Contention
   11 - 4Mhz No Memory Contention
 
+
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
