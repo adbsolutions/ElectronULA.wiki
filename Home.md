@@ -1,4 +1,8 @@
-The Electron ULA Replacement Board is my attempt to help learn RTL coding and Circuit Board Creation using KICAD.
+The Electron ULA Replacement Board is my attempt to help learn RTL coding and Circuit Board Creation using KICAD. Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
+
+See here
+
+https://github.com/hoglet67/ElectronFpga
 
 I started with board revision 1.0. This board simply provided the physical connectivity to a ULA socket (which needs to be fitted to the Electron Circuit board) and buffering for an FPGA board called the Eepizza Board (Unfortunately no longer available).
 
