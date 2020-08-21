@@ -1,4 +1,4 @@
-The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board creation using KICAD. Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
+The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board design using KICAD. Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
 
 See here for Dave's work
 
