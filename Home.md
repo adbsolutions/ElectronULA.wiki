@@ -1,0 +1,15 @@
+The Electron ULA Replacement Board is my attempt to help learn RTL coding and Circuit Board Creation using KICAD.
+
+I started with board revision 1.0. This board simply provided the physical connectivity to a ULA socket (which needs to be fitted to the Electron Circuit board) and buffering for an FPGA board called the Eepizza Board (Unfortunately no longer available).
+
+See here
+
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
+
+I then moved onto revision 1.01 which integrated an Intel MAX 10 FPGA directly onto the board negating the need for an Eepizza board.
+
+See here
+
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
+
+This moved to version 1.02 after some fixes and adding a bank of 4 switches which allows the selection of CPU speed and Video output standard. The version here 1.03 has some resistor pullups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds.
