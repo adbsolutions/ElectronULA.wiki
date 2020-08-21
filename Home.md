@@ -12,6 +12,8 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=
 
 I then moved onto revision 1.01 which integrated an Intel MAX 10 FPGA directly onto the board negating the need for an Eepizza board.
 
+![](https://stardot.org.uk/forums/download/file.php?id=56794&mode=view)
+
 See here
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
