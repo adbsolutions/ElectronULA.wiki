@@ -33,7 +33,9 @@ This moved to version 1.02 after some fixes and added a bank of 4 switches which
 The switches work as follows
 
 Switch Off = 1, On = 0 as per physical switch legend
+
 Switch default 1=off, 2=off, 3=on, 4=off
+
 Switch 1 - On None Interlaced, Off Interlaced
 Switch 2 - CPU Speed
 Switch 3 - CPU Speed
