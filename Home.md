@@ -14,7 +14,7 @@ The Eepizza board plugs into the above board as per the picture below
 
 ![](https://stardot.org.uk/forums/download/file.php?id=60241&mode=view)
 
-More info here
+More info here on fitting a ULA socket to the Electron which accepts the above board.
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
 
