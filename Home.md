@@ -8,6 +8,12 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 This is a picture of rev 1.0 of the board
 
+ULA Socket
+
+![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
+
+Actual board fitted to the socket
+
 ![](https://stardot.org.uk/forums/download/file.php?id=60240&mode=view)
 
 The Eepizza board plugs into the above board as per the picture below
