@@ -26,4 +26,4 @@ See here
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
 
-This moved to version 1.02 after some fixes and adding a bank of 4 switches which allows the selection of CPU speed and Video output standard. The version here 1.03 has some resistor pullups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds.
+This moved to version 1.02 after some fixes and adding a bank of 4 switches which allows the selection of CPU speed and Video output standard. The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds.
