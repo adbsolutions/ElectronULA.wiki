@@ -1,8 +1,10 @@
 The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board creation using KICAD. Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
 
+This is a picture of rev 1.0 of the board
+
 ![](https://stardot.org.uk/forums/download/file.php?id=60240&mode=view)
 
-See here
+More information here
 
 https://github.com/hoglet67/ElectronFpga
 
