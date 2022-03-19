@@ -8,7 +8,7 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 This is a picture of rev 1.0 of the board
 
-ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the BOM. 
+ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. 
 
 ![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
 
@@ -20,7 +20,7 @@ The Eepizza board plugs into the above board as per the picture below
 
 ![](https://stardot.org.uk/forums/download/file.php?id=60241&mode=view)
 
-More info here on fitting a ULA socket to the Electron which accepts the above board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket.
+More info here on fitting a ULA socket to the Electron which accepts the above board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket. Note the change to using 0.1" 2.54mm turned pin headers as above which are a better fit for the pins on the FPGA board.
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
 
@@ -35,6 +35,10 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=19463&hilit=electronula
 This moved to version 1.02 after some fixes and added a bank of 4 switches which allows the selection of CPU speed and the video interlacing.
 
 ![](https://stardot.org.uk/forums/download/file.php?id=57491&mode=view)
+
+The next version 1.03 was a minor change to add some pull-up resistors for the keyboard which made it work better when the processor speed was increased to 4mhz.
+
+The final version 1.04 added a micro SD card socket and extra ROMS to enable the use of MMFS.
 
 The switches work as follows
 
