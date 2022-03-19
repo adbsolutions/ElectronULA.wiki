@@ -66,9 +66,13 @@ xx1x    Disable extra plus 1 functions - ROMS and 6522 for MMFS
 CPU Speed
 
 00xx		CPU - 1Mhz No Memory Contention
+
 01xx		CPU - 1Mhz/2Mhz Memory Contention in modes 0-3 (Real Electron - Default)
+
 10xx		CPU - 2Mhz No Memory Contention
+
 11xx		CPU - 4Mhz No Memory Contention - Plus 1 does not work at 4Mhz
+
 
 
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
