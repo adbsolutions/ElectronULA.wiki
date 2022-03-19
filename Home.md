@@ -8,7 +8,7 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 This is a picture of rev 1.0 of the board
 
-ULA Socket on the Electron circuit board
+ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the BOM. 
 
 ![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
 
