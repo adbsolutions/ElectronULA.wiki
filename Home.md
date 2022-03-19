@@ -42,27 +42,29 @@ The next version 1.03 was a minor change to add some pull-up resistors for the k
 
 The final version 1.04 added a micro SD card socket and extra ROMS to enable the use of MMFS.
 
-The switches work as follows
+Switch Details
+--------------
 
 Switch Off = 1, On = 0 as per physical switch legend
 
-Switch default 1=off, 2=off, 3=on, 4=off
+Switch default 4=on, 3=off, 2=on, 1=off
 
-Switch 1 - On None Interlaced, Off Interlaced
+4321 switch order
 
-Switch 2 - CPU Speed
 
-Switch 3 - CPU Speed
+Video
+    
+xxx0		SVGA 60Hz
+xxx1		RGB 50Hz Interlaced (default)
+xx0x		Enable extra plus 1 functions - ROMS and 6522 for MMFS
+xx1x		Disable extra plus 1 functions - ROMS and 6522 for MMFS
 
-  00 - 1Mhz No Memory Contention
+CPU Speed
 
-  01 - 1Mhz/2Mhz Memory Contention in modes 0-3 (Real Electron)
-
-  10 - 2Mhz No Memory Contention
-
-  11 - 4Mhz No Memory Contention
-
-Switch 4 - Not used
+00xx		CPU - 1Mhz No Memory Contention
+01xx		CPU - 1Mhz/2Mhz Memory Contention in modes 0-3 (Real Electron - Default)
+10xx		CPU - 2Mhz No Memory Contention
+11xx		CPU - 4Mhz No Memory Contention - Plus 1 does not work at 4Mhz
 
 
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
