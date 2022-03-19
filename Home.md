@@ -75,6 +75,7 @@ CPU Speed
 
 
 
+
 The latest version in this Github repo is 1.03 and has some resistor pull-ups added to the keyboard lines to improve the response time of the keyboard when running at higher CPU speeds. Note I have not tested this board as Dave created a fix for the issue in the RTL which meant I did not need to order a replacement. Best to use this design though if you want to create a board yourself.
 
 NOTE: The 5V/GND input pins should only be used to power the board for programming the FPGA when not connected to the Electron circuit board. These pins are input only, no power can be drawn from them when connected to the Electron as there is a polarity protection diode on the 5V line.
