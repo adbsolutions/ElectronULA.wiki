@@ -42,6 +42,8 @@ The next version 1.03 was a minor change to add some pull-up resistors for the k
 
 The final version 1.04 added a micro SD card socket and extra ROMS to enable the use of MMFS. If you don't want to use the SD card socket as you already have a plus 1 for example then ensure you disable this functionality using the switches as indicated below.
 
+![](https://stardot.org.uk/forums/download/file.php?id=78725&mode=view)
+
 Switch Details
 --------------
 
