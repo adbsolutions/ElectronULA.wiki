@@ -3,7 +3,7 @@ The Electron ULA Replacement Board is my attempt to help learn RTL coding and ci
 The board is capable of providing the following
 
 1. Replace original ULA with exact same functionality and cycle accuracy
-2. Can, via selectable switch settings provide
+2. Can, via selectable switch and or keyboard settings provide
 
    Mode 7 support
 
