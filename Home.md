@@ -73,7 +73,7 @@ Switch default 4=on, 3=off, 2=on, 1=off
 
 Video
     
-xxx0    SVGA 60Hz
+xxx0    VGA 60Hz
 
 xxx1    RGB 50Hz Interlaced (default)
 
