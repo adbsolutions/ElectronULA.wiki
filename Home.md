@@ -1,4 +1,17 @@
-The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board design using KICAD. Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
+The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board design using KICAD. It is a new small circuit board which is used as a replacement for the original ULA.
+
+The board is capable of providing the following
+
+1. Replace original ULA with exact same functionality and cycle accuracy
+2. Can via switches setting also provides
+
+   Mode 7 support
+   VGA support
+   Increased processor speed up to 4mhz
+   MMFS support
+
+
+Note that 99% of the coding of the Electron ULA RTL is down to Dave (Hoglet). I simply adapted it slightly to work with my board design.
 
 See here for Dave's great work
 
@@ -73,7 +86,7 @@ CPU Speed
 
 10xx		CPU - 2Mhz No Memory Contention
 
-11xx		CPU - 4Mhz No Memory Contention - Plus 1 does not work at 4Mhz
+11xx		CPU - 4Mhz No Memory Contention
 
 
 
