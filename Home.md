@@ -29,7 +29,7 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. 
 
-More info here on fitting a ULA socket to the Electron which accepts the above board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket.
+More info here on fitting a ULA socket to the Electron which accepts the below board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket.
 
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
 
