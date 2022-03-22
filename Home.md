@@ -23,7 +23,7 @@ See here for Dave's great work
 https://github.com/hoglet67/ElectronFpga
 
 Some history of the development steps below
-——————————————————————————————————————————-
+___
 
 I started with board revision 1.0. This board simply provided the physical connectivity to a ULA socket (which needs to be fitted to the Electron Circuit board, the original socket on issue 2 and 4 boards cannot be used) and buffering for an FPGA board called the Eepizza Board (Unfortunately no longer available).
 
@@ -64,7 +64,7 @@ The final version 1.04 added a micro SD card socket and extra ROMS to enable the
 ![](https://stardot.org.uk/forums/download/file.php?id=78725&mode=view)
 
 Switch Details
---------------
+------------
 
 Switch Off = 1, On = 0 as per physical switch legend
 
