@@ -1,4 +1,4 @@
-The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board design using KICAD. It is a new small circuit board which is used as a replacement for the original ULA.
+The Electron ULA Replacement Board is my attempt to help learn RTL coding and circuit board design using KICAD. It is a new small circuit board which is used as a replacement for the original ULA in the Acorn Electron computer.
 
 The board is capable of providing the following
 
