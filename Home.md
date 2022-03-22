@@ -6,8 +6,11 @@ The board is capable of providing the following
 2. Can via selectable switch settings provide
 
    Mode 7 support
+
    VGA support
+
    Increased processor speed up to 4mhz
+
    MMFS support
 
 
