@@ -29,6 +29,10 @@ I started with board revision 1.0. This board simply provided the physical conne
 
 ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. 
 
+More info here on fitting a ULA socket to the Electron which accepts the above board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket.
+
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
+
 ![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
 
 This is a picture of rev 1.0 of the board fitted to the socket.
@@ -38,12 +42,6 @@ This is a picture of rev 1.0 of the board fitted to the socket.
 The Eepizza board plugs into the above board as per the picture below
 
 ![](https://stardot.org.uk/forums/download/file.php?id=60241&mode=view)
-
-More info here on fitting a ULA socket to the Electron which accepts the above board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket. 
-
-Also be aware of the change of socket. The original (and shown in the picture) had holes slightly too large so I recommend making the socket using 0.1" 2.54mm turned pin headers which are a better fit for the pins on the FPGA board. The Bill Of Materials includes these.
-
-https://stardot.org.uk/forums/viewtopic.php?f=3&t=9223&hilit=electron+ula&start=510#p257777
 
 I then moved onto revision 1.01 which integrated an Intel MAX 10 FPGA directly onto the board negating the need for an Eepizza board.
 
