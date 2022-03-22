@@ -24,13 +24,11 @@ https://github.com/hoglet67/ElectronFpga
 
 I started with board revision 1.0. This board simply provided the physical connectivity to a ULA socket (which needs to be fitted to the Electron Circuit board, the original socket on issue 2 and 4 boards cannot be used) and buffering for an FPGA board called the Eepizza Board (Unfortunately no longer available).
 
-This is a picture of rev 1.0 of the board
-
 ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. 
 
 ![](https://stardot.org.uk/forums/download/file.php?id=52799&mode=view)
 
-Actual board fitted to the socket
+This is a picture of rev 1.0 of the board fitted to the socket.
 
 ![](https://stardot.org.uk/forums/download/file.php?id=60240&mode=view)
 
