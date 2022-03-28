@@ -79,7 +79,7 @@ xxx1    RGB 50Hz Interlaced (default)
 
 MMFS
 
-xx0x    Enable extra hardware (6522) and ROMS for MMFS
+xx0x    Enable extra hardware (6522) and ROMS for MMFS (default)
 
 xx1x    Disable extra hardware (6522) and ROMS for MMFS
 
