@@ -77,6 +77,8 @@ xxx0    VGA 60Hz
 
 xxx1    RGB 50Hz Interlaced (default)
 
+MMFS
+
 xx0x    Enable extra plus 1 type functions - ROMS and 6522 for MMFS
 
 xx1x    Disable extra plus 1 type functions - ROMS and 6522 for MMFS
