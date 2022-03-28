@@ -57,7 +57,7 @@ This moved to version 1.02 after some fixes and added a bank of 4 switches which
 
 The next version 1.03 (not shown) was a minor change to add some pull-up resistors for the keyboard which made it work better when the processor speed was increased to 4mhz.
 
-The final version 1.04 added a micro SD card socket and extra ROMS to enable the use of MMFS. If you don't want to use the SD card socket as you already have a plus 1 for example then ensure you disable this functionality using the switches as indicated below.
+The final version 1.04 added a micro SD card socket and extra ROMS in the FPGA to enable the use of MMFS. If you don't want to use the SD card socket as you already have a plus 1 for example then ensure you disable this functionality using the switches as indicated below.
 
 ![](https://stardot.org.uk/forums/download/file.php?id=78725&mode=view)
 
