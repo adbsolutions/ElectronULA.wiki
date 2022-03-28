@@ -88,7 +88,7 @@ CPU Speed
 
 00xx		CPU - 1Mhz No Memory Contention
 
-01xx		CPU - 1Mhz/2Mhz Memory Contention in modes 0-3 (As per real ULA - Default)
+01xx		CPU - 1Mhz/2Mhz Memory Contention in modes 0-3 (As per real ULA - default)
 
 10xx		CPU - 2Mhz No Memory Contention
 
