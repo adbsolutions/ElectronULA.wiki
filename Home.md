@@ -27,7 +27,7 @@ Some history of the development steps below
 
 I started with board revision 1.0. This board simply provided the physical connectivity to a ULA socket (which needs to be fitted to the Electron Circuit board, the original socket on issue 2 and 4 boards cannot be used) and buffering for an FPGA board called the Eepizza Board (Unfortunately no longer available).
 
-ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. 
+ULA Socket on the Electron circuit board. Note since this was done it was found that the socket holes were slightly too large. I therefore recommend making the socket from 0.1" 2.54mm turned pin headers as per the Bill Of Materials. Ensure you fit the board to the pin header socket before soldering them to ensure correct alignment.
 
 More info here on fitting a ULA socket to the Electron which accepts the below board. Note the original ULA issue 6 and ULA/socket issue 2 and 4 can also be fitted to this socket.
 
@@ -92,7 +92,7 @@ CPU Speed
 
 10xx		CPU - 2Mhz No Memory Contention
 
-11xx		CPU - 4Mhz No Memory Contention
+11xx		CPU - 4Mhz No Memory Contention (Requires 6502 with 4Mhz support)
 
 
 
