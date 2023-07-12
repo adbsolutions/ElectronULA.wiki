@@ -96,6 +96,6 @@ CPU Speed
 
 The final version 1.05 fixed an issue with the NMI signal on and issue 2/4 board. This signal needs a pull up resistor which exists on the issue 6 board but not the issue 2/4. I therefore added the pull up to this version of the board. I also added some 33 ohm inline data bus resistors to help reduce the noise from the LVC4245 buffers which have a fast rise time. Picture of the final version 1.05 board below
 
-https://stardot.org.uk/forums/viewtopic.php?p=397862#p397862
+![](https://stardot.org.uk/forums/viewtopic.php?p=397862#p397862)
 
 NOTE: The 5V/GND input pins should only be used to power the board for programming the FPGA when not connected to the Electron circuit board. These pins are input only, no power can be drawn from them when connected to the Electron as there is a polarity protection diode on the 5V line.
