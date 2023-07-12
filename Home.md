@@ -94,7 +94,7 @@ CPU Speed
 
 11xx		CPU - 4Mhz No Memory Contention (Requires 6502 with 4Mhz support)
 
-The final version 1.05 fixed an issue with the NMI signal on an issue 2/4 board. This signal needs a pull up resistor which exists on the issue 6 board but not the issue 2/4. I therefore added the pull up to this version of the board. I also changed the pull ups on the IRQ and RST signals from 3.3V to 5V to provide great noise immunity. Finally I added some 33 ohm inline data bus resistors to help reduce the noise from the LVC4245 buffers which have a fast rise time. Picture of the final version 1.05 board below
+The final version 1.05 fixed an issue with the NMI signal on an issue 2/4 Electron circuit board. This signal needs a pull up resistor which exists on the issue 6 Electron circuit board but not the issue 2/4 board. I therefore added the pull up to this version of the ULA board. I also changed the pull ups on the IRQ and RST signals from 3.3V to 5V to provide greater noise immunity. Finally I added some 33 ohm inline data bus resistors to help reduce the noise from the LVC4245 buffers which have a fast rise time. Picture of the final version 1.05 board below
 
 ![](https://stardot.org.uk/forums/download/file.php?id=93730&mode=view)
 
