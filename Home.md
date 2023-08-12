@@ -98,4 +98,10 @@ The final version 1.05 fixed an issue with the NMI signal on an issue 2/4 Electr
 
 ![](https://stardot.org.uk/forums/download/file.php?id=93730&mode=view)
 
+Kicad view of both sides
+
+![ElectronULA_Front](https://github.com/EquasysIT/ElectronULA/assets/64793640/862f6751-16cb-478d-879f-fe6bb732e6d6)
+![ElectronULA_Back](https://github.com/EquasysIT/ElectronULA/assets/64793640/d814044f-2757-45a8-869b-1fb5a74357ff)
+
+
 NOTE: The 5V/GND input pins should only be used to power the board for programming the FPGA when not connected to the Electron circuit board. These pins are input only, no power can be drawn from them when connected to the Electron as there is a polarity protection diode on the 5V line.
