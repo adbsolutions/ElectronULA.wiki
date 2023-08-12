@@ -98,7 +98,7 @@ The final version 1.05 fixed an issue with the NMI signal on an issue 2/4 Electr
 
 ![](https://stardot.org.uk/forums/download/file.php?id=93730&mode=view)
 
-Kicad view of both sides
+Final Kicad view of both sides
 
 ![ElectronULA_Front](https://github.com/EquasysIT/ElectronULA/assets/64793640/ae9a80bd-c915-4511-a97c-8f8f572b4eab)
 ![ElectronULA_Back](https://github.com/EquasysIT/ElectronULA/assets/64793640/c80d0f59-4fd0-4425-a162-677bd87fac93)
