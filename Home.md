@@ -22,6 +22,8 @@ See here for Dave's great work
 
 https://github.com/hoglet67/ElectronFpga
 
+NOTE: If you want to compile the VHDL code from source I recommend sticking with version 22.11 build 917 otherwise the ROMs may not work due to the UFM IP changing between versions of Quartus. The UFM is memory within the FPGA which is used to store the ROMs. For some reason the speed of the UFM appears to change between versions.
+
 Some history of the development process below
 ------------
 
